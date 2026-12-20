@@ -62,6 +62,8 @@ def run_questions(items: list[QAItem], scorer, peft_model, cfg: AdvConfig, out_p
     search = AdversarialSearch(peft_model, scorer, cfg)
     rng = random.Random(seed)
     for n, item in enumerate(items):
+        if out_path.exists():  # guard against a second process writing to the same file
+            done = {json.loads(l)["uid"] for l in out_path.read_text().splitlines() if l.strip()}
         if item.uid in done:
             continue
         prompt = build_prompt(item.question, cfg.n_shots)

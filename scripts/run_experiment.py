@@ -32,6 +32,7 @@ def main(argv=None):
     ap.add_argument("--fixed-k", type=int, default=None, help="pad/cap every question to exactly K candidates (removes the K confound)")
     ap.add_argument("--distractors", type=int, default=0)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--start", type=int, default=0, help="skip the first START questions of the shuffled list (to split a run over GPUs or to run on new questions)")
     a = ap.parse_args(argv)
     p = PRESETS[a.preset]
     n = a.n_questions or p["n_questions"]
@@ -42,7 +43,7 @@ def main(argv=None):
     items = load_items(a.dataset, limit=None)
     import random
     random.Random(a.seed).shuffle(items)
-    items = items[: max(p["pool"], n)]
+    items = items[: max(p["pool"], n + a.start)]
     model, tok, dev = load_model_and_tokenizer(a.model)
     scorer = Scorer(model, tok, dev)
     if p["balance"]:  # pick questions where greedy is wrong and right (small run only)
@@ -52,7 +53,7 @@ def main(argv=None):
             flags.append(any(answers_match(g, x) for x in it.answers))
         items = [items[i] for i in select_balanced(flags, n, a.seed)]
     else:
-        items = items[:n]
+        items = items[a.start:a.start + n]
     peft_model = build_lora_model(model, cfg)
     run_questions(items, scorer, peft_model, cfg, out, a.n_samples, a.distractors, a.fixed_k or a.max_candidates, seed=a.seed, fixed_k=a.fixed_k)
     import transformers, peft

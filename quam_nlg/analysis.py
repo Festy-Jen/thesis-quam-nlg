@@ -15,7 +15,15 @@ SCORE_COLS = ["K", "maxprob_unc", "entropy_p0", "A_aleatoric", "A_epistemic", "A
 
 
 def load_records(path) -> list[dict]:
-    return [json.loads(l) for l in Path(path).read_text().splitlines() if l.strip()]
+    rows = [json.loads(l) for l in Path(path).read_text().splitlines() if l.strip()]
+    seen, out = set(), []
+    for r in rows:  # keep the first record per question (duplicates arise if two processes wrote to one file)
+        if r["uid"] in seen:
+            continue
+        seen.add(r["uid"]); out.append(r)
+    if len(out) < len(rows):
+        print(f"[load_records] {Path(path).name}: dropped {len(rows) - len(out)} duplicate records, kept {len(out)}")
+    return out
 
 
 def score_table(records, mode="last", temperature=1e-3, slack=1e-2, num_samples=None) -> pd.DataFrame:

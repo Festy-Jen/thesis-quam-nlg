@@ -85,7 +85,7 @@ def main(argv=None):
         x = np.arange(len(t)) + i * w
         ax.bar(x, t.AUROC, w, yerr=[t.AUROC - t.AUROC_lo, t.AUROC_hi - t.AUROC], capsize=2, label=name)
     ax.axhline(0.5, color="k", lw=0.8, ls="--"); ax.set_xticks(np.arange(len(auroc_rows[0][1])) + 0.4 - w / 2, [s.replace("Setting ", "") for s in auroc_rows[0][1].score], rotation=40, ha="right")
-    ax.set_ylabel("AUROC (wrong answer)"); ax.legend(); fig.tight_layout(); fig.savefig(a.out / "figures" / "auroc_comparison.png", dpi=200)
+    ax.set_ylabel("AUROC (wrong answer)"); ax.legend(loc="upper center", ncol=4, bbox_to_anchor=(0.5, 1.18), frameon=False, labels=["absolute","KL","no penalty","linear"]) if False else ax.legend(loc="upper center", ncol=4, bbox_to_anchor=(0.5, 1.15), frameon=False); fig.tight_layout(); fig.savefig(a.out / "figures" / "auroc_comparison.png", dpi=200)
     print("written to", a.out, sorted(p.name for p in (a.out / "tables").iterdir()))
 
 
