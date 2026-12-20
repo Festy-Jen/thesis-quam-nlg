@@ -18,10 +18,9 @@ The code adapts Quantification of Uncertainty with Adversarial Models (QUAM) to 
 6. **Evaluation:** wrong-answer detection (event: the highest-probability candidate under `p0` is invalid) with 2,000-resample bootstrap CIs and paired bootstrap differences against max-probability; correlation with the entropy of the target answer distribution; aleatoric-epistemic correlation and scatter plots; trajectory-weighting sensitivity; adversary collapse diagnostics. `analyze.py` also reports AUPR and FPR@95TPR; the thesis reports AUROC.
 
 ## Installation
-Unpinned installs can pull incompatible versions. Install the remaining packages from `requirements.txt` and pin the tested versions of `transformers` and `peft`:
+`requirements.txt` pins the tested versions of `transformers` (`5.27.1`) and `peft` (`0.22.0`) to avoid incompatible upgrades:
 ```bash
 pip install -r requirements.txt
-pip install "transformers==5.27.1" "peft==0.22.0"
 ```
 
 If you hit a `torchao` import error, uninstall it:
@@ -29,7 +28,7 @@ If you hit a `torchao` import error, uninstall it:
 pip uninstall -y torchao
 ```
 
-The thesis runs used `torch 2.11.0`, `transformers 5.27.1`, and `peft 0.22.0` on Kaggle (2 x NVIDIA T4, one process per GPU, seed 0). Pinning `transformers==5.27.1` and `peft==0.22.0` directly in `requirements.txt` is recommended for reproducible installs. A GPU is needed for the experiments; the unit tests run on CPU.
+The thesis runs used `torch 2.11.0`, `transformers 5.27.1`, and `peft 0.22.0` on Kaggle (2 x NVIDIA T4, one process per GPU, seed 0). A GPU is needed for the experiments; the unit tests run on CPU.
 
 ## Usage
 All results in the thesis come from `scripts/run_experiment.py`. Each run writes one JSON record per question to the `--out` file and, at the end, a `<out>.config.json` with the settings and library versions. The script can be resumed: questions already in the output file are skipped.
@@ -80,7 +79,7 @@ Important: the script defaults (`--penalty quam --c0 1 --eta 1.15 --lr 2e-3 --sc
 | `main_abs.jsonl` | early 64-question run with variable `K` (candidate-count leakage); not used in the thesis tables |
 
 ## Notes and caveats
-- The per-run `.config.json` files were not archived in this repository (only the `.jsonl` files were saved). The settings are given in the commands above and in Section 4.2 of the thesis.
+- Only `abs_lr1e6_s80.jsonl.config.json` is archived in this repository; the `.config.json` files for the other runs were not saved. The settings for all runs are given in the commands above and in Section 4.2 of the thesis.
 - Several result files were produced by restarted runs and contain duplicate records for some questions; `load_records` keeps the first record per question and prints how many were dropped.
 - The distractors of the candidate sets are drawn from a sequential random generator, so candidate sets depend on the processing order and can differ slightly if a run is split or resumed differently.
 - Labels ("wrong answer") use string matching against the dataset answers; a correct paraphrase can be labeled wrong. No manual check was done.
