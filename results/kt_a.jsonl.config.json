@@ -1,0 +1,30 @@
+{
+ "steps": 20,
+ "lr": 0.0001,
+ "c0": 50.0,
+ "eta": 1.0,
+ "c_schedule": "exp",
+ "update_c_every": 1,
+ "penalty": "quam_abs",
+ "score": "mean",
+ "lora_r": 8,
+ "lora_alpha": 16,
+ "lora_dropout": 0.0,
+ "target_modules": "all-linear",
+ "n_shots": 4,
+ "n_cal": 4,
+ "cal_batch": 2,
+ "seed": 0,
+ "versions": {
+  "torch": "2.11.0+cu130",
+  "transformers": "5.27.1",
+  "peft": "0.22.0"
+ },
+ "n_samples": 1,
+ "fixed_k": 4,
+ "max_candidates": 4,
+ "model": "Qwen/Qwen3.5-0.8B",
+ "dataset": "custom",
+ "preset": "full",
+ "n_questions": 48
+}
