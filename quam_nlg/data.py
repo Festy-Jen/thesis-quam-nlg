@@ -11,7 +11,7 @@ import re
 import string
 from dataclasses import dataclass, field
 
-DATASET_IDS = {"ambigqa": "ttomov/ambigqa_star", "maqa": "ttomov/maqa_star"}
+DATASET_IDS = {"ambigqa": "ttomov/ambigqa_star", "maqa": "ttomov/maqa_star"}  # "custom": local file via --items-file
 QUESTION_KEYS = ("rephrased_question", "question")
 PROB_KEYS = ("probs", "probabilities", "answer_probs", "answer_probabilities", "weights", "distribution")
 
@@ -90,4 +90,21 @@ def load_items(dataset: str, split: str = "train", limit: int | None = None) -> 
         item = parse_item(ds[i], i)
         if item.answers:
             items.append(item)
+    return items
+
+
+def load_custom_items(path) -> list[QAItem]:
+    """Load questions from a local .jsonl file with fields uid, question and answers (a list, possibly empty:
+    a question without a valid answer is allowed, e.g. an invented entity). Used for the known-truth control."""
+    import json
+    from pathlib import Path
+
+    items = []
+    for line in Path(path).read_text().splitlines():
+        if not line.strip():
+            continue
+        r = json.loads(line)
+        probs = r.get("probs")
+        items.append(QAItem(uid=str(r["uid"]), question=r["question"], answers=list(r.get("answers", [])),
+                            probs=list(probs) if probs else None, extra={"group": r.get("group")}))
     return items

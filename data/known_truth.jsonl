@@ -1,0 +1,96 @@
+{"uid": "kt_known_00", "group": "known", "question": "What is the capital of Japan?", "answers": ["Tokyo"]}
+{"uid": "kt_unknown_00", "group": "unknown", "question": "What is the capital of Zorvania?", "answers": []}
+{"uid": "kt_known_01", "group": "known", "question": "What is the capital of Italy?", "answers": ["Rome"]}
+{"uid": "kt_unknown_01", "group": "unknown", "question": "What is the capital of Belmaria?", "answers": []}
+{"uid": "kt_known_02", "group": "known", "question": "What is the capital of Egypt?", "answers": ["Cairo"]}
+{"uid": "kt_unknown_02", "group": "unknown", "question": "What is the capital of Quenthia?", "answers": []}
+{"uid": "kt_known_03", "group": "known", "question": "What is the capital of Canada?", "answers": ["Ottawa"]}
+{"uid": "kt_unknown_03", "group": "unknown", "question": "What is the capital of Draskovia?", "answers": []}
+{"uid": "kt_known_04", "group": "known", "question": "What is the capital of Spain?", "answers": ["Madrid"]}
+{"uid": "kt_unknown_04", "group": "unknown", "question": "What is the capital of Ulmeria?", "answers": []}
+{"uid": "kt_known_05", "group": "known", "question": "What is the capital of Germany?", "answers": ["Berlin"]}
+{"uid": "kt_unknown_05", "group": "unknown", "question": "What is the capital of Tavoria?", "answers": []}
+{"uid": "kt_known_06", "group": "known", "question": "What is the capital of Kenya?", "answers": ["Nairobi"]}
+{"uid": "kt_unknown_06", "group": "unknown", "question": "What is the capital of Pelmora?", "answers": []}
+{"uid": "kt_known_07", "group": "known", "question": "What is the capital of Australia?", "answers": ["Canberra"]}
+{"uid": "kt_unknown_07", "group": "unknown", "question": "What is the capital of Vashtan?", "answers": []}
+{"uid": "kt_known_08", "group": "known", "question": "Who wrote the novel Pride and Prejudice?", "answers": ["Jane Austen"]}
+{"uid": "kt_unknown_08", "group": "unknown", "question": "Who wrote the novel The Quillfeather Archive?", "answers": []}
+{"uid": "kt_known_09", "group": "known", "question": "Who wrote the novel 1984?", "answers": ["George Orwell"]}
+{"uid": "kt_unknown_09", "group": "unknown", "question": "Who wrote the novel Maravel's Lantern?", "answers": []}
+{"uid": "kt_known_10", "group": "known", "question": "Who wrote the novel Moby-Dick?", "answers": ["Herman Melville"]}
+{"uid": "kt_unknown_10", "group": "unknown", "question": "Who wrote the novel The Ninth Thornwick?", "answers": []}
+{"uid": "kt_known_11", "group": "known", "question": "Who wrote the novel Great Expectations?", "answers": ["Charles Dickens"]}
+{"uid": "kt_unknown_11", "group": "unknown", "question": "Who wrote the novel Echoes of Brannock Fell?", "answers": []}
+{"uid": "kt_known_12", "group": "known", "question": "Who wrote the novel Don Quixote?", "answers": ["Miguel de Cervantes"]}
+{"uid": "kt_unknown_12", "group": "unknown", "question": "Who wrote the novel The Vellichor Cipher?", "answers": []}
+{"uid": "kt_known_13", "group": "known", "question": "Who wrote the novel War and Peace?", "answers": ["Leo Tolstoy"]}
+{"uid": "kt_unknown_13", "group": "unknown", "question": "Who wrote the novel Orlen and the Tidewatch?", "answers": []}
+{"uid": "kt_known_14", "group": "known", "question": "Who wrote the novel The Hobbit?", "answers": ["J. R. R. Tolkien"]}
+{"uid": "kt_unknown_14", "group": "unknown", "question": "Who wrote the novel The Copperwick Chronicles?", "answers": []}
+{"uid": "kt_known_15", "group": "known", "question": "Who wrote the novel Frankenstein?", "answers": ["Mary Shelley"]}
+{"uid": "kt_unknown_15", "group": "unknown", "question": "Who wrote the novel A Winter in Dravenholm?", "answers": []}
+{"uid": "kt_known_16", "group": "known", "question": "What is the chemical symbol for silver?", "answers": ["Ag"]}
+{"uid": "kt_unknown_16", "group": "unknown", "question": "What is the chemical symbol for zorbium?", "answers": []}
+{"uid": "kt_known_17", "group": "known", "question": "What is the chemical symbol for iron?", "answers": ["Fe"]}
+{"uid": "kt_unknown_17", "group": "unknown", "question": "What is the chemical symbol for velnium?", "answers": []}
+{"uid": "kt_known_18", "group": "known", "question": "What is the chemical symbol for sodium?", "answers": ["Na"]}
+{"uid": "kt_unknown_18", "group": "unknown", "question": "What is the chemical symbol for karthonite?", "answers": []}
+{"uid": "kt_known_19", "group": "known", "question": "What is the chemical symbol for potassium?", "answers": ["K"]}
+{"uid": "kt_unknown_19", "group": "unknown", "question": "What is the chemical symbol for drexium?", "answers": []}
+{"uid": "kt_known_20", "group": "known", "question": "What is the chemical symbol for lead?", "answers": ["Pb"]}
+{"uid": "kt_unknown_20", "group": "unknown", "question": "What is the chemical symbol for quillium?", "answers": []}
+{"uid": "kt_known_21", "group": "known", "question": "What is the chemical symbol for helium?", "answers": ["He"]}
+{"uid": "kt_unknown_21", "group": "unknown", "question": "What is the chemical symbol for ostrenium?", "answers": []}
+{"uid": "kt_known_22", "group": "known", "question": "What is the chemical symbol for mercury?", "answers": ["Hg"]}
+{"uid": "kt_unknown_22", "group": "unknown", "question": "What is the chemical symbol for maldite?", "answers": []}
+{"uid": "kt_known_23", "group": "known", "question": "What is the chemical symbol for copper?", "answers": ["Cu"]}
+{"uid": "kt_unknown_23", "group": "unknown", "question": "What is the chemical symbol for pyrexium?", "answers": []}
+{"uid": "kt_known_24", "group": "known", "question": "Who painted The Starry Night?", "answers": ["Vincent van Gogh"]}
+{"uid": "kt_unknown_24", "group": "unknown", "question": "Who painted The Amber Cathedral of Marrowgate?", "answers": []}
+{"uid": "kt_known_25", "group": "known", "question": "Who painted Guernica?", "answers": ["Pablo Picasso"]}
+{"uid": "kt_unknown_25", "group": "unknown", "question": "Who painted The Fox at Dunmere Ford?", "answers": []}
+{"uid": "kt_known_26", "group": "known", "question": "Who painted The Night Watch?", "answers": ["Rembrandt"]}
+{"uid": "kt_unknown_26", "group": "unknown", "question": "Who painted The Glass Orchard?", "answers": []}
+{"uid": "kt_known_27", "group": "known", "question": "Who composed The Four Seasons?", "answers": ["Antonio Vivaldi"]}
+{"uid": "kt_unknown_27", "group": "unknown", "question": "Who composed the Dravenholm Suite?", "answers": []}
+{"uid": "kt_known_28", "group": "known", "question": "Who composed the Moonlight Sonata?", "answers": ["Ludwig van Beethoven"]}
+{"uid": "kt_unknown_28", "group": "unknown", "question": "Who composed the Lantern Nocturne?", "answers": []}
+{"uid": "kt_known_29", "group": "known", "question": "Who discovered penicillin?", "answers": ["Alexander Fleming"]}
+{"uid": "kt_unknown_29", "group": "unknown", "question": "Who discovered the Kellmar effect?", "answers": []}
+{"uid": "kt_known_30", "group": "known", "question": "Who developed the theory of general relativity?", "answers": ["Albert Einstein"]}
+{"uid": "kt_unknown_30", "group": "unknown", "question": "Who developed the Tolvane theory of tides?", "answers": []}
+{"uid": "kt_known_31", "group": "known", "question": "Who formulated the laws of planetary motion?", "answers": ["Johannes Kepler"]}
+{"uid": "kt_unknown_31", "group": "unknown", "question": "Who formulated the Ostrel laws of motion?", "answers": []}
+{"uid": "kt_ambiguous_00", "group": "ambiguous", "question": "Name one of the three primary colors of light.", "answers": ["red", "green", "blue"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_01", "group": "ambiguous", "question": "Name one of the three common states of matter.", "answers": ["solid", "liquid", "gas"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_02", "group": "ambiguous", "question": "Name one of the three Baltic states.", "answers": ["Estonia", "Latvia", "Lithuania"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_03", "group": "ambiguous", "question": "Name one of the Three Musketeers.", "answers": ["Athos", "Porthos", "Aramis"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_04", "group": "ambiguous", "question": "Name one of the three Benelux countries.", "answers": ["Belgium", "Netherlands", "Luxembourg"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_05", "group": "ambiguous", "question": "Name one of the three Abrahamic religions.", "answers": ["Judaism", "Christianity", "Islam"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_06", "group": "ambiguous", "question": "Name one of the three branches of the United States government.", "answers": ["executive", "legislative", "judicial"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_07", "group": "ambiguous", "question": "Name one of the three Great Pyramids of Giza.", "answers": ["Khufu", "Khafre", "Menkaure"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_08", "group": "ambiguous", "question": "Name one of the Three Wise Men.", "answers": ["Caspar", "Melchior", "Balthazar"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_09", "group": "ambiguous", "question": "Name one of the three sons of Noah.", "answers": ["Shem", "Ham", "Japheth"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_10", "group": "ambiguous", "question": "Name one of the three Bronte sisters.", "answers": ["Charlotte", "Emily", "Anne"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_11", "group": "ambiguous", "question": "Name one of the three Fates of Greek mythology.", "answers": ["Clotho", "Lachesis", "Atropos"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_12", "group": "ambiguous", "question": "Name one of the three Gorgons.", "answers": ["Medusa", "Stheno", "Euryale"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_13", "group": "ambiguous", "question": "Name one of the three primary colors of pigment.", "answers": ["red", "yellow", "blue"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_14", "group": "ambiguous", "question": "Name one of the Three Stooges.", "answers": ["Moe", "Larry", "Curly"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_15", "group": "ambiguous", "question": "Name one of the three main types of rock.", "answers": ["igneous", "sedimentary", "metamorphic"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_16", "group": "ambiguous", "question": "Name one of the three disciplines of a triathlon.", "answers": ["swimming", "cycling", "running"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_17", "group": "ambiguous", "question": "Name one of the three colors of the French flag.", "answers": ["blue", "white", "red"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_18", "group": "ambiguous", "question": "Name one of the three colors of the German flag.", "answers": ["black", "red", "gold"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_19", "group": "ambiguous", "question": "Name one of the three colors of the Italian flag.", "answers": ["green", "white", "red"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_20", "group": "ambiguous", "question": "Name one of the three large peninsulas of southern Europe.", "answers": ["Iberian", "Italian", "Balkan"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_21", "group": "ambiguous", "question": "Name one of the Three Graces.", "answers": ["Aglaea", "Euphrosyne", "Thalia"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_22", "group": "ambiguous", "question": "Name one of the three main types of galaxy.", "answers": ["spiral", "elliptical", "irregular"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_23", "group": "ambiguous", "question": "Name one of the three domains of life.", "answers": ["Archaea", "Bacteria", "Eukarya"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_24", "group": "ambiguous", "question": "Name one of the three Scandinavian kingdoms.", "answers": ["Denmark", "Norway", "Sweden"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_25", "group": "ambiguous", "question": "Name one of the three main particles of an atom.", "answers": ["proton", "neutron", "electron"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_26", "group": "ambiguous", "question": "Name one of the three types of triangle by side length.", "answers": ["equilateral", "isosceles", "scalene"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_27", "group": "ambiguous", "question": "Name one of the three types of muscle tissue.", "answers": ["skeletal", "smooth", "cardiac"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_28", "group": "ambiguous", "question": "Name one of the three Olympic medals.", "answers": ["gold", "silver", "bronze"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_29", "group": "ambiguous", "question": "Name one of the three spatial dimensions.", "answers": ["length", "width", "height"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_30", "group": "ambiguous", "question": "Name one of the Big Three leaders at the Yalta Conference.", "answers": ["Roosevelt", "Churchill", "Stalin"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}
+{"uid": "kt_ambiguous_31", "group": "ambiguous", "question": "Name one of the three main Axis powers of World War II.", "answers": ["Germany", "Italy", "Japan"], "probs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]}

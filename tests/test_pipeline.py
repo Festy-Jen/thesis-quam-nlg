@@ -150,3 +150,11 @@ def test_fixed_k_and_first_line(setup, tmp_path):
     run_questions(items, scorer, build_lora_model(model, cfg), cfg, out, n_samples=1, max_candidates=4, fixed_k=4, log=lambda *_: None)
     recs = A.load_records(out)
     assert recs and all(len(r["answers"]) == 4 for r in recs)
+
+
+def test_custom_items_loader(tmp_path):
+    from quam_nlg.data import load_custom_items
+    f = tmp_path / "q.jsonl"
+    f.write_text('{"uid": "a", "question": "Q1?", "answers": []}\n{"uid": "b", "question": "Q2?", "answers": ["x", "y"], "probs": [0.5, 0.5]}\n')
+    items = load_custom_items(f)
+    assert [i.uid for i in items] == ["a", "b"] and items[0].answers == [] and items[1].probs == [0.5, 0.5]

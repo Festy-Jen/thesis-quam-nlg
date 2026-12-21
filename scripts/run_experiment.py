@@ -5,7 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import torch
 from quam_nlg.adversarial import AdvConfig, build_lora_model
-from quam_nlg.data import answers_match, load_items
+from quam_nlg.data import answers_match, load_custom_items, load_items
 from quam_nlg.lm import Scorer, load_model_and_tokenizer
 from quam_nlg.pipeline import build_candidates, run_questions, select_balanced
 from quam_nlg.prompts import build_prompt
@@ -18,7 +18,8 @@ PRESETS = {"small": dict(n_questions=12, steps=15, balance=True, pool=48),
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--preset", choices=PRESETS, default="small")
-    ap.add_argument("--dataset", choices=("ambigqa", "maqa"), default="ambigqa")
+    ap.add_argument("--dataset", choices=("ambigqa", "maqa", "custom"), default="ambigqa")
+    ap.add_argument("--items-file", type=Path, default=None, help="questions .jsonl for --dataset custom (e.g. data/known_truth.jsonl)")
     ap.add_argument("--model", default="Qwen/Qwen3.5-0.8B")
     ap.add_argument("--out", type=Path, default=None)
     ap.add_argument("--n-questions", type=int); ap.add_argument("--steps", type=int)
@@ -40,7 +41,7 @@ def main(argv=None):
                     penalty=a.penalty, score=a.score, lora_r=a.lora_r, seed=a.seed)
     out = a.out or Path("results") / f"{a.dataset}_{a.preset}.jsonl"
     torch.manual_seed(a.seed)
-    items = load_items(a.dataset, limit=None)
+    items = load_custom_items(a.items_file) if a.dataset == "custom" else load_items(a.dataset, limit=None)
     import random
     random.Random(a.seed).shuffle(items)
     items = items[: max(p["pool"], n + a.start)]
